@@ -1,0 +1,105 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap");
+ 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+html {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #1f4e5f;
+  font-family: "Lexend", system-ui, sans-serif;
+}
+ 
+/* body itself is the calculator, so the HTML stays the same */
+body {
+  width: min(360px, calc(100vw - 40px));
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  background: #e8eef0;
+  border-radius: 28px;
+  box-shadow: 0 10px 0 #143540, 0 28px 45px rgba(0, 0, 0, 0.35);
+}
+ 
+/* result screen, shown at the top */
+#store {
+  order: -1;
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 16px 20px;
+  margin-bottom: 6px;
+  background: #b9d3c2;
+  color: #10261c;
+  border: 4px solid #2b3f46;
+  border-radius: 14px;
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+ 
+#store:empty::before {
+  content: "0";
+  opacity: 0.35;
+}
+ 
+input {
+  width: 100%;
+  padding: 14px 16px;
+  font: inherit;
+  font-size: 1rem;
+  color: #17262c;
+  background: #ffffff;
+  border: 2px solid #c3d0d5;
+  border-radius: 12px;
+}
+ 
+#operator {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+ 
+input:focus-visible {
+  outline: 3px solid #f2a93b;
+  outline-offset: 1px;
+  border-color: transparent;
+}
+ 
+#calculate {
+  padding: 15px;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2a1a00;
+  background: #f2a93b;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 5px 0 #b8761a;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+ 
+#calculate:hover {
+  background: #ffbb52;
+}
+ 
+#calculate:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #b8761a;
+}
+ 
+#calculate:focus-visible {
+  outline: 3px solid #1f4e5f;
+  outline-offset: 3px;
+}
+ 
